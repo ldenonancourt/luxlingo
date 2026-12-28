@@ -1,0 +1,241 @@
+{
+  "id": "verben",
+  "order": 1,
+  "title": "Verben",
+  "titleFr": "Les verbes",
+  "descriptionFr": "Conjugaison, verbes à préfixe, réflexifs et modaux, impératif, passé composé et prétérit.",
+  "icon": "🏃",
+  "pages": "p. 136–140",
+  "lesson": [
+    {
+      "heading": "Verbes réguliers et irréguliers",
+      "blocks": [
+        { "type": "text", "text": "Au présent, on enlève -en de l'infinitif et on ajoute les terminaisons -en, -s, -t, -en, -t, -en. Les verbes irréguliers changent de radical avec du et hien/si/hatt, mais gardent les mêmes terminaisons." },
+        {
+          "type": "table",
+          "head": ["Persoun", "wunnen (régulier)", "fueren (irrégulier)"],
+          "rows": [
+            ["ech", "wunn**en**", "fuer**en**"],
+            ["du", "wunn**s**", "**fier**s"],
+            ["hien/si/hatt", "wunn**t**", "**fier**t"],
+            ["mir", "wunn**en**", "fuer**en**"],
+            ["dir/Dir", "wunn**t**", "fuer**t**"],
+            ["si", "wunn**en**", "fuer**en**"]
+          ]
+        },
+        { "type": "tip", "text": "La n-Reegel touche aussi les verbes : Ech fueren an d'Stad, mais Ech fuere mam Bus. Les autres verbes du livre sont dans le tableau des verbes (📖) de l'accueil." }
+      ]
+    },
+    {
+      "heading": "Verbes à préfixe",
+      "blocks": [
+        { "type": "text", "text": "Un préfixe peut donner un tout autre sens au verbe. Certains préfixes restent toujours collés au verbe, d'autres s'en séparent." },
+        { "type": "text", "text": "**Préfixes inséparables** (non accentués) : be-, ent-, er-, ver-, zer-, iwwer-, ënner-… Par exemple : beschreiwen, entschëllegen, erfannen, verkafen, zerstéieren. L'accent tombe sur le verbe." },
+        {
+          "type": "table",
+          "head": ["Persoun", "verkafen"],
+          "rows": [
+            ["ech", "verkafen"],
+            ["du", "verk**ee**fs"],
+            ["hien/si/hatt", "verk**ee**ft"],
+            ["mir", "verkafen"],
+            ["dir/Dir", "verkaaft"],
+            ["si", "verkafen"]
+          ]
+        },
+        { "type": "text", "text": "**Préfixes séparables** (accentués) : an-, aus-, bäi-, erof-, erop-, fort-, heem-, mat-, no-, of-, op-, un-, vir-, zou-, zréck-… Au présent, le préfixe va à la fin de la phrase. Un même verbe peut prendre beaucoup de préfixes : eroffueren, eropfueren, fortfueren, heemfueren, matfueren, ufueren, zréckfueren…" },
+        {
+          "type": "examples",
+          "items": [
+            { "lb": "fortfueren → Ech **fueren** haut den Owend um 8 Auer **fort**.", "fr": "partir → Je pars ce soir à 8 heures." },
+            { "lb": "opstoen → Ech **stinn** all Moien um 7 Auer **op**.", "fr": "se lever → Je me lève tous les matins à 7 heures." },
+            { "lb": "uruffen → Ech **ruffen** dech muer **un**.", "fr": "appeler → Je t'appelle demain." }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Verbes réflexifs",
+      "blocks": [
+        { "type": "text", "text": "Les verbes réflexifs s'emploient avec un pronom réflexif, qui correspond toujours au sujet." },
+        {
+          "type": "table",
+          "head": ["Persoun", "sech tommelen (se dépêcher)"],
+          "rows": [
+            ["ech", "tommele **mech**"],
+            ["du", "tommels **dech**"],
+            ["hien/si/hatt", "tommelt **sech**"],
+            ["mir", "tommelen **eis**"],
+            ["dir/Dir", "tommelt **iech/Iech**"],
+            ["si", "tommele **sech**"]
+          ]
+        },
+        { "type": "text", "text": "**Vrais réflexifs** (« echt ») : toujours avec le pronom réflexif, par exemple sech tommelen, sech erhuelen, sech erkalen.\n**Faux réflexifs** (« onecht ») : le pronom peut être remplacé par une autre personne ou une chose, par exemple (sech) wäschen, (sech) kämmen, (sech) raséieren, (sech) schminken." },
+        {
+          "type": "examples",
+          "items": [
+            { "lb": "Ech wäsche **mech**.", "fr": "Je me lave." },
+            { "lb": "Ech wäsche **mäin Auto**.", "fr": "Je lave ma voiture." }
+          ]
+        },
+        { "type": "text", "text": "Certains verbes sont à la fois réflexifs et séparables (sech umellen, sech undoen, sech ausdoen…) : le pronom suit le verbe, le préfixe va à la fin." },
+        {
+          "type": "examples",
+          "items": [
+            { "lb": "Ech melle **mech** fir de Cours **un**.", "fr": "Je m'inscris au cours." },
+            { "lb": "Hatt deet **sech** **un**.", "fr": "Elle s'habille." }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Les verbes modaux",
+      "blocks": [
+        { "type": "text", "text": "Il y a cinq verbes modaux : mussen, däerfen, sollen, kënnen et wëllen. On conjugue le verbe modal ; l'autre verbe reste à l'infinitif, à la fin de la phrase. Le verbe modal change le sens de la phrase." },
+        {
+          "type": "table",
+          "head": ["Verbe", "Sens", "Exemple"],
+          "rows": [
+            ["mussen", "devoir (obligation)", "Ech **muss** muer **schaffen**."],
+            ["däerfen", "avoir le droit (permission)", "Ech **däerf** hei **parken**."],
+            ["sollen", "devoir (conseil)", "Ech **soll** méi Sport **maachen**."],
+            ["kënnen", "pouvoir, savoir (possibilité)", "Ech **kann** den Owend **kommen**."],
+            ["wëllen", "vouloir (souhait)", "Ech **wëll** an d'Vakanz **fueren**."]
+          ]
+        },
+        {
+          "type": "table",
+          "head": ["Persoun", "mussen", "däerfen", "sollen", "kënnen", "wëllen"],
+          "rows": [
+            ["ech", "**muss**", "**däerf**", "**soll**", "**kann**", "**wëll**"],
+            ["du", "muss", "däerfs", "solls", "**kanns**", "wëlls"],
+            ["hien/si/hatt", "**muss**", "**däerf**", "**soll**", "**kann**", "**wëll(t)**"],
+            ["mir", "mussen", "däerfen", "sollen", "kënnen", "wëllen"],
+            ["dir/Dir", "musst", "däerft", "sollt", "kënnt", "wëllt"],
+            ["si", "mussen", "däerfen", "sollen", "kënnen", "wëllen"]
+          ]
+        },
+        { "type": "tip", "text": "wäerten sert à former le futur, mais il peut aussi exprimer une certitude, une probabilité ou une hypothèse : Hie wäert krank sinn. (Il doit être malade.)" }
+      ]
+    },
+    {
+      "heading": "L'impératif",
+      "blocks": [
+        { "type": "text", "text": "L'impératif sert à donner un ordre ou une invitation. Il n'existe qu'à la 2e personne : singulier (du) et pluriel (dir). Singulier = radical du verbe ; pluriel = radical + t." },
+        {
+          "type": "table",
+          "head": ["Infinitiv", "Singulier (du)", "Pluriel (dir)"],
+          "rows": [
+            ["huelen", "Huel!", "Huel**t**!"],
+            ["maachen", "Maach!", "Maach**t**!"],
+            ["kommen", "Komm!", "Komm**t**!"],
+            ["erafueren", "Fuer eran!", "Fuer**t** eran!"],
+            ["sech kämmen", "Kämm dech!", "Kämm**t** iech!"],
+            ["sech umellen", "Mell dech un!", "Mell**t** iech un!"]
+          ]
+        },
+        { "type": "text", "text": "Quelques verbes sont irréguliers :" },
+        {
+          "type": "table",
+          "head": ["Infinitiv", "Singulier (du)", "Pluriel (dir)"],
+          "rows": [
+            ["hunn", "Hief!", "Hutt!"],
+            ["sinn", "Sief!", "Sidd!"],
+            ["gesinn", "Geséi!", "Gesitt!"],
+            ["ginn", "Gëff!", "Gitt!"],
+            ["goen", "Géi!", "Gitt!"],
+            ["stoen", "Stéi!", "Stitt!"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Le passé composé",
+      "blocks": [
+        { "type": "text", "text": "Le passé composé se forme avec l'auxiliaire **hunn** ou **sinn** + le participe passé, placé à la fin de la phrase." },
+        { "type": "text", "text": "On utilise **sinn** avec : sinn, bleiwen, ginn, geschéien ; les verbes de changement (wuessen, aschlofen, erwächen, stierwen…) ; les verbes de déplacement (goen, kommen, schwammen, lafen, fueren, fléien…).\nTous les autres verbes prennent **hunn**, et les verbes réflexifs prennent toujours **hunn**." },
+        {
+          "type": "examples",
+          "items": [
+            { "lb": "Ech **sinn** an d'Stad **gaangen**.", "fr": "Je suis allé en ville. (déplacement → sinn)" },
+            { "lb": "Mir **hunn** eng Pizza **giess**.", "fr": "Nous avons mangé une pizza." },
+            { "lb": "Hatt **huet** sech **ugedoen**.", "fr": "Elle s'est habillée. (réflexif → hunn)" }
+          ]
+        },
+        {
+          "type": "table",
+          "head": ["Forme du participe", "Exemples"],
+          "rows": [
+            ["ge-…-t", "laachen → gelaacht, wunnen → gewunnt, schaffen → geschafft"],
+            ["ge-…", "schlofen → geschlof, iessen → giess, fueren → gefuer"],
+            ["ge-…-en", "schwammen → geschwommen, schreiwen → geschriwwen"],
+            ["…-ge-…-t (séparable)", "oppassen → opgepasst, umellen → ugemellt"],
+            ["…-ge-… (séparable)", "aschlofen → ageschlof, uruffen → ugeruff"],
+            ["…-ge-…-en (séparable)", "undoen → ugedoen, opstoen → opgestanen"],
+            ["…-t (sans ge-)", "kafen → kaaft, verkafen → verkaaft, telefonéieren → telefonéiert"],
+            ["… (sans ge-)", "kommen → komm, verléieren → verluer"],
+            ["…-en (sans ge-)", "bleiwen → bliwwen, goen → gaangen, héieren → héieren"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Le prétérit",
+      "blocks": [
+        { "type": "text", "text": "Le prétérit est un temps du passé qu'on n'utilise plus beaucoup. On l'emploie surtout avec sinn et hunn, les verbes modaux et quelques verbes fréquents. Pour tous les autres, on utilise le passé composé." },
+        {
+          "type": "table",
+          "head": ["Persoun", "sinn", "hunn"],
+          "rows": [
+            ["ech", "war", "hat"],
+            ["du", "waars", "has"],
+            ["hien/si/hatt", "war", "hat"],
+            ["mir", "waren", "haten"],
+            ["dir/Dir", "waart", "hat"],
+            ["si", "waren", "haten"]
+          ]
+        },
+        {
+          "type": "table",
+          "head": ["Infinitiv", "Prétérit (ech)"],
+          "rows": [
+            ["däerfen / kënnen / sollen / wëllen", "duerft / konnt / sollt / wollt"],
+            ["ginn / goen / kommen", "gouf / goung / koum"],
+            ["kréien / soen / wëssen", "krut / sot / wousst (wosst)"],
+            ["hänken / leien / sëtzen / stoen", "houng / louch / souz / stoung"]
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    { "id": "verb-1", "lb": "Du ___ all {Dag|M} mam {Bus|M}.", "answer": "fiers", "options": ["fiers", "fuers", "fiert", "fueren"], "fr": "Tu prends le bus tous les jours.", "explanation": "fueren est irrégulier : du fiers, hien/si/hatt fiert. Le radical change, les terminaisons restent -s et -t." },
+    { "id": "verb-2", "lb": "Hatt ___ zu Esch.", "answer": "wunnt", "options": ["wunnt", "wunns", "wunnen", "wunn"], "fr": "Elle habite à Esch.", "explanation": "hien/si/hatt → radical + -t : wunnt." },
+    { "id": "verb-3", "lb": "Mir ___ eisen {Auto|M}.", "answer": "verkafen", "options": ["verkafen", "verkeefs", "verkeeft", "verkaaft"], "fr": "Nous vendons notre voiture.", "explanation": "mir → -en. Le radical change (verkeef-) seulement avec du et hien/si/hatt." },
+    { "id": "verb-4", "lb": "Hie ___ säin {Auto|M}.", "answer": "verkeeft", "options": ["verkeeft", "verkaft", "verkeefs", "verkafen"], "fr": "Il vend sa voiture.", "explanation": "verkafen est irrégulier : du verkeefs, hien/si/hatt verkeeft." },
+    { "id": "verb-5", "lb": "Ech stinn all {Moien|M} um 7 {Auer|F} ___.", "answer": "op", "options": ["op", "un", "of", "aus"], "fr": "Je me lève tous les matins à 7 heures.", "explanation": "opstoen est séparable : au présent, le préfixe op va à la fin de la phrase." },
+    { "id": "verb-6", "lb": "Ech ruffen dech muer ___.", "answer": "un", "options": ["un", "op", "of", "aus"], "fr": "Je t'appelle demain.", "explanation": "uruffen (appeler) est séparable : Ech ruffen … un." },
+    { "id": "verb-7", "lb": "Du muss ___ tommelen!", "answer": "dech", "options": ["dech", "dir", "sech", "mech"], "fr": "Tu dois te dépêcher !", "explanation": "sech tommelen est réflexif : du → dech." },
+    { "id": "verb-8", "lb": "Mir tommelen ___.", "answer": "eis", "options": ["eis", "ons", "sech", "iech"], "fr": "Nous nous dépêchons.", "explanation": "Pronom réflexif de mir : eis." },
+    { "id": "verb-9", "lb": "D'{Kanner|PL} wäsche ___.", "answer": "sech", "options": ["sech", "hinnen", "si", "eis"], "fr": "Les enfants se lavent.", "explanation": "Pronom réflexif de si (ils/elles) : sech." },
+    { "id": "verb-10", "lb": "Ech melle ___ fir de {Cours|M} un.", "answer": "mech", "options": ["mech", "mir", "dech", "sech"], "fr": "Je m'inscris au cours.", "explanation": "sech umellen est réflexif et séparable : Ech melle mech … un." },
+    { "id": "verb-11", "lb": "Ech ___ haut schaffen.", "answer": "muss", "options": ["muss", "mussen", "musst", "misst"], "fr": "Je dois travailler aujourd'hui.", "explanation": "mussen : ech muss. L'autre verbe reste à l'infinitif, à la fin de la phrase." },
+    { "id": "verb-12", "lb": "Du ___ gutt Lëtzebuergesch schwätzen.", "answer": "kanns", "options": ["kanns", "kënns", "kann", "kënnt"], "fr": "Tu sais bien parler luxembourgeois.", "explanation": "kënnen : ech kann, du kanns, hien/si/hatt kann." },
+    { "id": "verb-13", "lb": "Mir ___ an d'{Vakanz|F} fueren.", "answer": "wëllen", "options": ["wëllen", "wëll", "wëlls", "wëllt"], "fr": "Nous voulons partir en vacances.", "explanation": "wëllen : mir wëllen." },
+    { "id": "verb-14", "lb": "Dir ___ hei net fëmmen.", "answer": "däerft", "options": ["däerft", "däerfs", "däerf", "däerfen"], "fr": "Vous n'avez pas le droit de fumer ici.", "explanation": "däerfen (permission) : dir/Dir däerft." },
+    { "id": "verb-15", "lb": "Du ___ méi {Waasser|N} drénken.", "answer": "solls", "options": ["solls", "soll", "sollt", "sollen"], "fr": "Tu devrais boire plus d'eau.", "explanation": "sollen (conseil) : du solls." },
+    { "id": "verb-16", "lb": "___ roueg, {Kanner|PL}!", "answer": "Sidd", "options": ["Sidd", "Sief", "Sinn", "Sitt"], "fr": "Soyez calmes, les enfants !", "explanation": "Impératif de sinn : Sief ! (du), Sidd ! (dir)." },
+    { "id": "verb-17", "lb": "___ mir w.e.g. d'{Salz|N}!", "answer": "Gëff", "options": ["Gëff", "Gitt", "Ginn", "Géi"], "fr": "Passe-moi le sel, s'il te plaît !", "explanation": "Impératif de ginn : Gëff ! (du), Gitt ! (dir)." },
+    { "id": "verb-18", "lb": "___ {Gedold|F}!", "answer": "Hief", "options": ["Hief", "Hutt", "Hunn", "Hat"], "fr": "Aie de la patience !", "explanation": "Impératif de hunn : Hief ! (du), Hutt ! (dir)." },
+    { "id": "verb-19", "lb": "___ d'{Dier|F} zou, w.e.g.!", "answer": "Maach", "options": ["Maach", "Maacht", "Maachen", "Mécht"], "fr": "Ferme la porte, s'il te plaît !", "explanation": "Impératif singulier = radical du verbe : maachen → Maach ! (pluriel : Maacht !)." },
+    { "id": "verb-20", "lb": "Gëschter ___ ech an d'{Stad|F} gaangen.", "answer": "sinn", "options": ["sinn", "hunn", "war", "hat"], "fr": "Hier, je suis allé en ville.", "explanation": "goen exprime un déplacement → passé composé avec sinn." },
+    { "id": "verb-21", "lb": "Mir ___ eng {Pizza|F} giess.", "answer": "hunn", "options": ["hunn", "sinn", "haten", "waren"], "fr": "Nous avons mangé une pizza.", "explanation": "La plupart des verbes forment le passé composé avec hunn." },
+    { "id": "verb-22", "lb": "Hatt ___ sech gëschter erkaalt.", "answer": "huet", "options": ["huet", "ass", "war", "hat"], "fr": "Elle a pris froid hier.", "explanation": "Les verbes réflexifs forment toujours le passé composé avec hunn." },
+    { "id": "verb-23", "lb": "D'{Kanner|PL} si fréi ___.", "answer": "ageschlof", "options": ["ageschlof", "geschlof", "ageschlooft", "aschlofen"], "fr": "Les enfants se sont endormis tôt.", "explanation": "aschlofen exprime un changement → sinn. Verbe séparable : a + ge + schlof = ageschlof." },
+    { "id": "verb-24", "lb": "Ech hunn e {Bréif|M} ___.", "answer": "geschriwwen", "options": ["geschriwwen", "geschreiwt", "geschriwwt", "schreiwen"], "fr": "J'ai écrit une lettre.", "explanation": "schreiwen → geschriwwen : forme ge-…-en, et le radical change." },
+    { "id": "verb-25", "lb": "Wat hues du ___?", "answer": "kaaft", "options": ["kaaft", "gekaaft", "gekaf", "kafen"], "fr": "Qu'est-ce que tu as acheté ?", "explanation": "kafen → kaaft, sans ge-." },
+    { "id": "verb-26", "lb": "Gëschter ___ ech krank.", "answer": "war", "options": ["war", "waren", "hat", "sinn"], "fr": "Hier, j'étais malade.", "explanation": "Prétérit de sinn : ech war." },
+    { "id": "verb-27", "lb": "Gëschter ___ mir keng {Zäit|F}.", "answer": "haten", "options": ["haten", "hat", "waren", "has"], "fr": "Hier, nous n'avions pas le temps.", "explanation": "Prétérit de hunn : mir haten." },
+    { "id": "verb-28", "lb": "Als {Kand|N} ___ ech net schwammen.", "answer": "konnt", "options": ["konnt", "kann", "kënnt", "kënnen"], "fr": "Enfant, je ne savais pas nager.", "explanation": "Prétérit de kënnen : ech konnt." }
+  ]
+}

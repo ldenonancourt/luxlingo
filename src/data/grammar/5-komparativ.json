@@ -1,0 +1,78 @@
+{
+  "id": "komparativ",
+  "order": 5,
+  "title": "De Komparativ",
+  "titleFr": "Le comparatif",
+  "descriptionFr": "Comparer deux personnes ou deux choses avec méi, manner, net esou, grad esou… wéi.",
+  "icon": "⚖️",
+  "pages": "p. 145",
+  "lesson": [
+    {
+      "heading": "Comparer deux personnes ou deux choses",
+      "blocks": [
+        { "type": "text", "text": "Pour comparer, on place un petit mot devant l'adjectif ou l'adverbe, sans le modifier. Le deuxième élément de la comparaison est introduit par wéi (« que » ou « aussi… que »)." },
+        {
+          "type": "table",
+          "head": ["Mot", "Sens", "Exemple"],
+          "rows": [
+            ["méi", "plus (>)", "Den Tom ass **méi grouss wéi** d'Lisa."],
+            ["manner", "moins (<)", "D'Jackett ass **manner deier wéi** de Mantel."],
+            ["net esou", "pas aussi (<)", "Hien ass **net esou sportlech wéi** seng Schwëster."],
+            ["grad esou", "aussi (=)", "Déi kuerz Jupe ass **grad esou deier wéi** déi laang."]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "lb": "Den Tom ass méi grouss wéi d'Lisa.", "fr": "Tom est plus grand que Lisa." },
+            { "lb": "D'Jackett ass manner deier wéi de Mantel.", "fr": "La veste est moins chère que le manteau." },
+            { "lb": "Hien ass net esou sportlech wéi seng Schwëster.", "fr": "Il n'est pas aussi sportif que sa sœur." },
+            { "lb": "Déi kuerz Jupe ass grad esou deier wéi déi laang.", "fr": "La jupe courte est aussi chère que la longue." }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Attention : quatre exceptions",
+      "blocks": [
+        { "type": "text", "text": "Pour ces quatre mots, on ne forme pas le comparatif avec méi : ils ont une forme propre." },
+        {
+          "type": "table",
+          "head": ["Positif", "Komparativ", "Sens"],
+          "rows": [
+            ["gär", "**léiwer**", "aimer (faire) → préférer"],
+            ["gutt", "**besser**", "bien / bon → mieux / meilleur"],
+            ["vill", "**méi**", "beaucoup → plus"],
+            ["wéineg", "**manner**", "peu → moins"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "lb": "Ech kucke gär Filmer, mä ech liese **léiwer**.", "fr": "J'aime regarder des films, mais je préfère lire." },
+            { "lb": "Ech spille gutt Tennis, mä meng Schwëster spillt **besser**.", "fr": "Je joue bien au tennis, mais ma sœur joue mieux." },
+            { "lb": "Du schaffs vill, mä ech schaffen nach **méi**.", "fr": "Tu travailles beaucoup, mais je travaille encore plus." },
+            { "lb": "Hien huet wéineg Zäit, mä ech hunn nach **manner** Zäit.", "fr": "Il a peu de temps, mais j'en ai encore moins." }
+          ]
+        },
+        { "type": "tip", "text": "Astuce : pour dire « préférer », pense à léiwer : Ech drénke léiwer Téi. = Je préfère le thé." }
+      ]
+    }
+  ],
+  "questions": [
+    { "id": "komp-1", "lb": "Den {Zuch|M} ass ___ séier wéi de {Bus|M}.", "answer": "méi", "options": ["méi", "manner", "grad esou", "besser"], "fr": "Le train est plus rapide que le bus.", "explanation": "Plus… que → méi… wéi." },
+    { "id": "komp-2", "lb": "D'{Jackett|F} ass ___ deier wéi de {Mantel|M}.", "answer": "manner", "options": ["manner", "méi", "léiwer", "besser"], "fr": "La veste est moins chère que le manteau.", "explanation": "Moins… que → manner… wéi." },
+    { "id": "komp-3", "lb": "D'{Anna|N} ass ___ grouss wéi de {Marc|M}.", "answer": "grad esou", "options": ["grad esou", "méi", "manner", "net esou"], "fr": "Anna est aussi grande que Marc.", "explanation": "Aussi… que (=) → grad esou… wéi." },
+    { "id": "komp-4", "lb": "Ech drénke ___ {Téi|M} wéi {Kaffi|M}.", "answer": "léiwer", "options": ["léiwer", "besser", "méi", "manner"], "fr": "Je préfère le thé au café.", "explanation": "gär → léiwer (préférer)." },
+    { "id": "komp-5", "lb": "D'{Lisa|N} kacht ___ wéi ech.", "answer": "besser", "options": ["besser", "léiwer", "méi gutt", "manner"], "fr": "Lisa cuisine mieux que moi.", "explanation": "gutt → besser. On ne dit pas « méi gutt »." },
+    { "id": "komp-6", "lb": "Ech hunn haut ___ {Zäit|F} wéi gëschter.", "answer": "manner", "options": ["manner", "méi", "besser", "léiwer"], "fr": "J'ai moins de temps aujourd'hui qu'hier.", "explanation": "wéineg → manner (moins)." },
+    { "id": "komp-7", "lb": "Du schaffs ___ wéi ech.", "answer": "méi", "options": ["méi", "besser", "léiwer", "grad esou"], "fr": "Tu travailles plus que moi.", "explanation": "vill → méi (plus)." },
+    { "id": "komp-8", "lb": "Lëtzebuerg ass ___ grouss wéi Frankräich.", "answer": "net esou", "options": ["net esou", "grad esou", "méi", "besser"], "fr": "Le Luxembourg n'est pas aussi grand que la France.", "explanation": "Pas aussi… que → net esou… wéi." },
+    { "id": "komp-9", "lb": "De {Paul|M} ass méi al ___ d'{Sarah|N}.", "answer": "wéi", "options": ["wéi", "wann", "wou", "dass"], "fr": "Paul est plus âgé que Sarah.", "explanation": "Le deuxième élément de la comparaison est introduit par wéi." },
+    { "id": "komp-10", "lb": "Mir fuere ___ mam {Zuch|M} wéi mam {Auto|M}.", "answer": "léiwer", "options": ["léiwer", "besser", "méi", "manner"], "fr": "Nous préférons prendre le train plutôt que la voiture.", "explanation": "gär → léiwer (préférer)." },
+    { "id": "komp-11", "lb": "Den {Hond|M} ass ___ grouss wéi d'{Päerd|N}.", "answer": "manner", "options": ["manner", "méi", "grad esou", "léiwer"], "fr": "Le chien est moins grand que le cheval.", "explanation": "Moins… que → manner… wéi." },
+    { "id": "komp-12", "lb": "Si spillt ___ {Piano|M} wéi hire {Mann|M}.", "answer": "besser", "options": ["besser", "léiwer", "méi gutt", "manner"], "fr": "Elle joue mieux du piano que son mari.", "explanation": "gutt → besser (mieux)." },
+    { "id": "komp-13", "lb": "Ech iessen ___ {Fleesch|N} wéi {Geméis|N}.", "answer": "manner", "options": ["manner", "net esou", "léiwer", "besser"], "fr": "Je mange moins de viande que de légumes.", "explanation": "wéineg → manner (moins de)." },
+    { "id": "komp-14", "lb": "Den {Tom|M} ass ___ sportlech wéi de {Ben|M}.", "answer": "méi", "options": ["méi", "besser", "léiwer", "manner"], "fr": "Tom est plus sportif que Ben.", "explanation": "Plus… que → méi… wéi. L'adjectif (sportlech) ne change pas." }
+  ]
+}

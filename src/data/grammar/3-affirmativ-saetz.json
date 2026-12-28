@@ -1,0 +1,63 @@
+{
+  "id": "affirmativ-saetz",
+  "order": 3,
+  "title": "Affirmativ Sätz",
+  "titleFr": "Les phrases affirmatives",
+  "descriptionFr": "L'ordre des mots : le verbe conjugué en 2e position, la partie non conjuguée à la fin.",
+  "icon": "🧩",
+  "pages": "p. 144",
+  "lesson": [
+    {
+      "heading": "Le verbe conjugué en 2e position",
+      "blocks": [
+        { "type": "text", "text": "Dans une phrase affirmative, le verbe conjugué est **toujours en 2e position**. Le sujet se place soit juste avant le verbe, soit juste après." },
+        {
+          "type": "examples",
+          "items": [
+            { "lb": "**Ech** **ginn** e Freideg an de Kino.", "fr": "Je vais au cinéma vendredi. (sujet en 1re position)" },
+            { "lb": "E Freideg **ginn** **ech** an de Kino.", "fr": "Vendredi, je vais au cinéma. (sujet juste après le verbe)" }
+          ]
+        },
+        { "type": "tip", "text": "Si le verbe est en 1re position, la phrase devient une question : Gees du e Freideg an de Kino ?" }
+      ]
+    },
+    {
+      "heading": "La partie non conjuguée à la fin",
+      "blocks": [
+        { "type": "text", "text": "Les éléments non conjugués du verbe vont à la **dernière position** : le participe passé, le préfixe d'un verbe séparable, ou l'infinitif après un verbe modal. Entre les deux, c'est le « Mëttelfeld » (le milieu de la phrase)." },
+        {
+          "type": "table",
+          "head": ["Type", "Position 1", "Position 2 (conjugué)", "Milieu", "Fin (non conjugué)"],
+          "rows": [
+            ["Présent", "Ech", "**ginn**", "e Freideg an de Kino.", ""],
+            ["Passé", "E Freideg", "**sinn**", "ech an de Kino", "**gaangen**."],
+            ["Séparable", "Ech", "**stinn**", "um sechs Auer", "**op**."],
+            ["Séparable au passé", "Um sechs Auer", "**sinn**", "ech", "**opgestanen**."],
+            ["Réflexif", "Hie", "**raséiert**", "sech um siwen Auer.", ""],
+            ["Réflexif au passé", "Um siwen Auer", "**huet**", "hie sech", "**raséiert**."],
+            ["Réflexif + séparable", "Hatt", "**deet**", "sech um hallwer aacht", "**un**."],
+            ["Réflexif + séparable au passé", "Um hallwer aacht", "**huet**", "hatt sech", "**ugedoen**."],
+            ["Verbe modal", "Haut", "**muss**", "ech", "**schaffen**."]
+          ]
+        },
+        { "type": "tip", "text": "Le pronom réflexif (sech, mech…) se place juste après le verbe conjugué, ou juste après le sujet quand celui-ci suit le verbe : Um siwen Auer huet hie sech raséiert." }
+      ]
+    }
+  ],
+  "questions": [
+    { "id": "satz-1", "lb": "___", "answer": "E Freideg ginn ech an de Kino.", "options": ["E Freideg ginn ech an de Kino.", "E Freideg ech ginn an de Kino.", "E Freideg ech an de Kino ginn.", "Ginn ech e Freideg an de Kino."], "fr": "Vendredi, je vais au cinéma.", "explanation": "Le verbe conjugué (ginn) est toujours en 2e position. La phrase commence par « E Freideg », donc le sujet (ech) vient juste après le verbe." },
+    { "id": "satz-2", "lb": "___", "answer": "Ech stinn um sechs Auer op.", "options": ["Ech stinn um sechs Auer op.", "Ech opstinn um sechs Auer.", "Ech um sechs Auer stinn op.", "Ech stinn op sechs Auer um."], "fr": "Je me lève à six heures.", "explanation": "Verbe séparable : stinn en 2e position, le préfixe op à la fin." },
+    { "id": "satz-3", "lb": "___", "answer": "Um sechs Auer sinn ech opgestanen.", "options": ["Um sechs Auer sinn ech opgestanen.", "Um sechs Auer ech sinn opgestanen.", "Um sechs Auer sinn opgestanen ech.", "Um sechs Auer opgestanen sinn ech."], "fr": "À six heures, je me suis levé.", "explanation": "L'auxiliaire (sinn) en 2e position, le sujet juste après, le participe (opgestanen) à la fin." },
+    { "id": "satz-4", "lb": "___", "answer": "Hie raséiert sech um siwen Auer.", "options": ["Hie raséiert sech um siwen Auer.", "Hie sech raséiert um siwen Auer.", "Hie raséiert um siwen Auer sech.", "Hie sech um siwen Auer raséiert."], "fr": "Il se rase à sept heures.", "explanation": "Le verbe conjugué (raséiert) en 2e position, le pronom réflexif (sech) juste après." },
+    { "id": "satz-5", "lb": "___", "answer": "Um siwen Auer huet hie sech raséiert.", "options": ["Um siwen Auer huet hie sech raséiert.", "Um siwen Auer hie huet sech raséiert.", "Um siwen Auer huet hie raséiert sech.", "Um siwen Auer huet sech raséiert hie."], "fr": "À sept heures, il s'est rasé.", "explanation": "huet en 2e position, puis le sujet (hie), le pronom réflexif (sech), et le participe (raséiert) à la fin." },
+    { "id": "satz-6", "lb": "___", "answer": "Hatt deet sech um hallwer aacht un.", "options": ["Hatt deet sech um hallwer aacht un.", "Hatt undeet sech um hallwer aacht.", "Hatt deet un sech um hallwer aacht.", "Hatt sech deet um hallwer aacht un."], "fr": "Elle s'habille à huit heures et demie.", "explanation": "Réflexif et séparable : deet en 2e position, sech juste après, le préfixe un à la fin." },
+    { "id": "satz-7", "lb": "___", "answer": "Haut musse mir schaffen.", "options": ["Haut musse mir schaffen.", "Haut mir mussen schaffen.", "Haut musse schaffen mir.", "Haut mir schaffe mussen."], "fr": "Aujourd'hui, nous devons travailler.", "explanation": "Le verbe modal (mussen) en 2e position, le sujet juste après, l'infinitif (schaffen) à la fin. n-Reegel : musse mir." },
+    { "id": "satz-8", "lb": "___", "answer": "Den Owend kucken ech e Film.", "options": ["Den Owend kucken ech e Film.", "Den Owend ech kucken e Film.", "Den Owend kucken e Film ech.", "Kucken ech den Owend e Film."], "fr": "Ce soir, je regarde un film.", "explanation": "« Den Owend » occupe la 1re position : le verbe (kucken) suit, puis le sujet (ech). Avec le verbe en 1re position, ce serait une question." },
+    { "id": "satz-9", "lb": "Muer ___ an d'{Stad|F}.", "answer": "fuere mir", "options": ["fuere mir", "mir fueren", "fueren", "mir fuere"], "fr": "Demain, nous allons en ville.", "explanation": "« Muer » est en 1re position : le verbe vient en 2e position, puis le sujet. n-Reegel : fuere mir." },
+    { "id": "satz-10", "lb": "Gëschter ___ eng {Pizza|F} giess.", "answer": "hu mir", "options": ["hu mir", "mir hunn", "mir hu", "hunn"], "fr": "Hier, nous avons mangé une pizza.", "explanation": "Après « Gëschter », l'auxiliaire en 2e position, puis le sujet. n-Reegel : hu mir." },
+    { "id": "satz-11", "lb": "Mir sinn e {Samschdeg|M} an de {Kino|M} ___.", "answer": "gaangen", "options": ["gaangen", "goen", "ginn", "gaang"], "fr": "Samedi, nous sommes allés au cinéma.", "explanation": "Le participe passé (gaangen) va à la fin de la phrase." },
+    { "id": "satz-12", "lb": "Den {Owend|M} ruffen ech meng {Mamm|F} ___.", "answer": "un", "options": ["un", "op", "aus", "of"], "fr": "Ce soir, j'appelle ma mère.", "explanation": "Verbe séparable (uruffen) : le préfixe un va à la fin." },
+    { "id": "satz-13", "lb": "Muer kann ech net ___.", "answer": "kommen", "options": ["kommen", "komm", "kënnen", "kann"], "fr": "Demain, je ne peux pas venir.", "explanation": "Avec un verbe modal (kann), l'autre verbe reste à l'infinitif, à la fin." },
+    { "id": "satz-14", "lb": "___", "answer": "Mäi Brudder wunnt zënter zwee Joer zu Lëtzebuerg.", "options": ["Mäi Brudder wunnt zënter zwee Joer zu Lëtzebuerg.", "Mäi Brudder zënter zwee Joer wunnt zu Lëtzebuerg.", "Zënter zwee Joer mäi Brudder wunnt zu Lëtzebuerg.", "Wunnt mäi Brudder zënter zwee Joer zu Lëtzebuerg."], "fr": "Mon frère habite au Luxembourg depuis deux ans.", "explanation": "Le sujet (Mäi Brudder) est en 1re position, le verbe conjugué (wunnt) juste après." }
+  ]
+}

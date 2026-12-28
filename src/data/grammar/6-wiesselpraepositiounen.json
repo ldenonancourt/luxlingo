@@ -1,0 +1,115 @@
+{
+  "id": "wiesselpraepositiounen",
+  "order": 6,
+  "title": "Wiesselpräpositiounen",
+  "titleFr": "Les prépositions à double cas",
+  "descriptionFr": "Accusatif pour un déplacement (Wuer?), datif pour une position (Wou?).",
+  "icon": "📍",
+  "pages": "p. 146",
+  "lesson": [
+    {
+      "heading": "Onze prépositions à double cas",
+      "blocks": [
+        { "type": "text", "text": "En luxembourgeois, il y a onze prépositions dites « Wiesselpräpositiounen » : selon le sens de la phrase, elles sont suivies de l'accusatif ou du datif." },
+        {
+          "type": "table",
+          "head": ["Präpositioun", "Sens"],
+          "rows": [
+            ["an", "dans, à, en"],
+            ["op", "sur, à"],
+            ["bei", "chez, près de"],
+            ["un", "à, contre (accroché, collé à)"],
+            ["widdert", "contre"],
+            ["niewent", "à côté de"],
+            ["tëschent", "entre"],
+            ["virun", "devant"],
+            ["hannert", "derrière"],
+            ["iwwert", "au-dessus de"],
+            ["ënnert", "sous"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wuer ? ou Wou ?",
+      "blocks": [
+        { "type": "text", "text": "Déplacement : on peut demander Wuer? ou Wouhin? (où va-t-on ?) → accusatif.\nPosition : on peut demander Wou? (où est-on ?) → datif." },
+        {
+          "type": "table",
+          "head": ["Wuer? (Akkusativ)", "Wou? (Dativ)"],
+          "rows": [
+            ["Ech ginn **an de** Buttek.", "Ech sinn **am** Buttek."],
+            ["Ech ginn **an d'**Crèche.", "Ech sinn **an der** Crèche."],
+            ["Ech ginn **an d'**Gebai.", "Ech sinn **am** Gebai."],
+            ["Ech ginn **op d'**Post.", "Ech sinn **op der** Post."],
+            ["Ech gi **bei den** Dokter.", "Ech si **beim** Dokter."]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Les articles",
+      "blocks": [
+        {
+          "type": "table",
+          "head": ["Genre", "Akkusativ (Wuer?)", "Dativ (Wou?)"],
+          "rows": [
+            ["M", "de / den", "dem"],
+            ["F", "d'", "der"],
+            ["N", "d'", "dem"],
+            ["PL", "d'", "den"]
+          ]
+        },
+        { "type": "tip", "text": "Contractions : am = an dem, um = op dem, beim = bei dem, virum = virun dem." },
+        { "type": "text", "text": "À l'accusatif masculin, de ou den suit la n-Reegel : op den Dësch (D), mais op de Stull (S). Les prénoms féminins sont neutres : bei d'Nadine → beim Nadine." }
+      ]
+    },
+    {
+      "heading": "Verbes de mouvement et de position",
+      "blocks": [
+        { "type": "text", "text": "Ces verbes vont souvent par paires : le verbe de mouvement prend l'accusatif, le verbe de position le datif." },
+        {
+          "type": "table",
+          "head": ["Mouvement (Akkusativ)", "Position (Dativ)"],
+          "rows": [
+            ["leeën (poser à plat)", "läien (être posé à plat)"],
+            ["stellen (poser debout)", "stoen (être debout)"],
+            ["sech setzen (s'asseoir)", "sëtzen (être assis)"],
+            ["hänken (accrocher)", "hänken (être accroché)"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "lb": "Ech leeën d'Buch **op den** Dësch. → D'Buch läit **um** Dësch.", "fr": "Je pose le livre sur la table. → Le livre est sur la table." },
+            { "lb": "Ech stellen d'Fläsch **an de** Frigo. → D'Fläsch steet **am** Frigo.", "fr": "Je mets la bouteille au frigo. → La bouteille est au frigo." },
+            { "lb": "Ech setze mech **op de** Stull. → Ech sëtzen **um** Stull.", "fr": "Je m'assieds sur la chaise. → Je suis assis sur la chaise." },
+            { "lb": "Ech hänken d'Bild **un d'**Mauer. → D'Bild hänkt **un der** Mauer.", "fr": "J'accroche le tableau au mur. → Le tableau est accroché au mur." }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    { "id": "wp-1", "lb": "Ech ginn ___ {Kino|M}.", "answer": "an de", "options": ["an de", "am", "an der", "an d'"], "fr": "Je vais au cinéma.", "explanation": "Déplacement (Wuer?) → accusatif. Kino est masculin ; devant K le n tombe : an de." },
+    { "id": "wp-2", "lb": "Ech sinn ___ {Kino|M}.", "answer": "am", "options": ["am", "an de", "an der", "an d'"], "fr": "Je suis au cinéma.", "explanation": "Position (Wou?) → datif. an + dem = am." },
+    { "id": "wp-3", "lb": "Mir fueren ___ {Stad|F}.", "answer": "an d'", "options": ["an d'", "an der", "am", "an de"], "fr": "Nous allons en ville.", "explanation": "Déplacement (Wuer?) → accusatif. Stad est féminin : d'." },
+    { "id": "wp-4", "lb": "Mir wunnen ___ {Stad|F}.", "answer": "an der", "options": ["an der", "an d'", "am", "an de"], "fr": "Nous habitons en ville.", "explanation": "Position (Wou?) → datif. Stad est féminin : der." },
+    { "id": "wp-5", "lb": "Ech leeën d'{Buch|N} ___ {Dësch|M}.", "answer": "op den", "options": ["op den", "um", "op der", "op d'"], "fr": "Je pose le livre sur la table.", "explanation": "Mouvement (leeën) → accusatif. Dësch est masculin ; devant D le n reste : op den." },
+    { "id": "wp-6", "lb": "D'{Buch|N} läit ___ {Dësch|M}.", "answer": "um", "options": ["um", "op den", "op der", "op d'"], "fr": "Le livre est posé sur la table.", "explanation": "Position (läien) → datif. op + dem = um." },
+    { "id": "wp-7", "lb": "Ech hänken d'{Bild|N} ___ {Mauer|F}.", "answer": "un d'", "options": ["un d'", "un der", "um", "un de"], "fr": "J'accroche le tableau au mur.", "explanation": "Mouvement (accrocher) → accusatif. Mauer est féminin : d'." },
+    { "id": "wp-8", "lb": "D'{Bild|N} hänkt ___ {Mauer|F}.", "answer": "un der", "options": ["un der", "un d'", "um", "un de"], "fr": "Le tableau est accroché au mur.", "explanation": "Position → datif. Mauer est féminin : der." },
+    { "id": "wp-9", "lb": "Hie geet ___ {Dokter|M}.", "answer": "bei den", "options": ["bei den", "beim", "bei der", "bei d'"], "fr": "Il va chez le médecin.", "explanation": "Déplacement (Wuer?) → accusatif. Dokter est masculin ; devant D le n reste : bei den." },
+    { "id": "wp-10", "lb": "Hien ass ___ {Dokter|M}.", "answer": "beim", "options": ["beim", "bei den", "bei der", "bei d'"], "fr": "Il est chez le médecin.", "explanation": "Position (Wou?) → datif. bei + dem = beim." },
+    { "id": "wp-11", "lb": "Ech gi ___ {Nadine|N}.", "answer": "bei d'", "options": ["bei d'", "beim", "bei der", "bei den"], "fr": "Je vais chez Nadine.", "explanation": "Déplacement → accusatif. Les prénoms féminins sont neutres : d'." },
+    { "id": "wp-12", "lb": "Ech si ___ {Nadine|N}.", "answer": "beim", "options": ["beim", "bei der", "bei d'", "bei den"], "fr": "Je suis chez Nadine.", "explanation": "Position → datif. Les prénoms féminins sont neutres : bei + dem = beim." },
+    { "id": "wp-13", "lb": "Den {Auto|M} steet ___ {Haus|N}.", "answer": "hannert dem", "options": ["hannert dem", "hannert d'", "hannert der", "hannert den"], "fr": "La voiture est derrière la maison.", "explanation": "Position (stoen) → datif. Haus est neutre : dem." },
+    { "id": "wp-14", "lb": "D'{Lamp|F} hänkt ___ {Dësch|M}.", "answer": "iwwert dem", "options": ["iwwert dem", "iwwert den", "iwwert der", "iwwert d'"], "fr": "La lampe est suspendue au-dessus de la table.", "explanation": "Position → datif. Dësch est masculin : dem." },
+    { "id": "wp-15", "lb": "Den {Hond|M} läit ___ {Bett|N}.", "answer": "ënnert dem", "options": ["ënnert dem", "ënnert d'", "ënnert der", "ënnert den"], "fr": "Le chien est couché sous le lit.", "explanation": "Position (läien) → datif. Bett est neutre : dem." },
+    { "id": "wp-16", "lb": "Ech stellen d'{Schong|PL} ___ {Bett|N}.", "answer": "ënnert d'", "options": ["ënnert d'", "ënnert dem", "ënnert der", "ënnert den"], "fr": "Je mets les chaussures sous le lit.", "explanation": "Mouvement (stellen) → accusatif. Bett est neutre : d'." },
+    { "id": "wp-17", "lb": "Ech stellen d'{Blummen|PL} ___ {Fënster|F}.", "answer": "virun d'", "options": ["virun d'", "virun der", "virum", "virun de"], "fr": "Je mets les fleurs devant la fenêtre.", "explanation": "Mouvement (stellen) → accusatif. Fënster est féminin : d'." },
+    { "id": "wp-18", "lb": "D'{Blumme|PL} stinn ___ {Fënster|F}.", "answer": "virun der", "options": ["virun der", "virun d'", "virum", "virun de"], "fr": "Les fleurs sont devant la fenêtre.", "explanation": "Position (stoen) → datif. Fënster est féminin : der." },
+    { "id": "wp-19", "lb": "Ech setze mech ___ {Stull|M}.", "answer": "op de", "options": ["op de", "um", "op der", "op d'"], "fr": "Je m'assieds sur la chaise.", "explanation": "Mouvement (sech setzen) → accusatif. Stull est masculin ; devant S le n tombe : op de." },
+    { "id": "wp-20", "lb": "Ech sëtzen ___ {Stull|M}.", "answer": "um", "options": ["um", "op de", "op der", "op d'"], "fr": "Je suis assis sur la chaise.", "explanation": "Position (sëtzen) → datif. op + dem = um." }
+  ]
+}

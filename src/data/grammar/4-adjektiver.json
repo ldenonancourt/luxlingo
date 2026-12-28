@@ -1,0 +1,117 @@
+{
+  "id": "adjektiver",
+  "order": 4,
+  "title": "D'Adjektiver",
+  "titleFr": "Les adjectifs",
+  "descriptionFr": "Accorder l'adjectif devant le nom selon le genre, avec la n-Reegel.",
+  "icon": "🎨",
+  "pages": "p. 145",
+  "lesson": [
+    {
+      "heading": "À quoi servent les adjectifs ?",
+      "blocks": [
+        { "type": "text", "text": "Les adjectifs (d'Adjektiver) décrivent les noms (d'Substantiver). Placé après le verbe, l'adjectif ne change jamais. Placé devant le nom, il prend une terminaison qui dépend du genre du nom." },
+        {
+          "type": "examples",
+          "items": [
+            { "lb": "Mäin T-Shirt ass **blo**.", "fr": "Mon t-shirt est bleu. (après le verbe : pas de terminaison)" },
+            { "lb": "Ech hunn e **bloen** T-Shirt un.", "fr": "Je porte un t-shirt bleu. (devant le nom : terminaison)" }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Les terminaisons devant le nom",
+      "blocks": [
+        {
+          "type": "table",
+          "head": ["Genre", "Terminaison", "Exemple"],
+          "rows": [
+            ["M", "-en", "e blo**en** T-Shirt"],
+            ["F", "—", "eng blo Jackett"],
+            ["N", "-t", "e blo**t** Hiem"],
+            ["PL", "—", "blo Sandalen"]
+          ]
+        },
+        { "type": "text", "text": "La terminaison est la même avec l'article indéfini (e, eng) et avec dee, déi, dat :" },
+        {
+          "type": "examples",
+          "items": [
+            { "lb": "dee blo**en** T-Shirt", "fr": "ce t-shirt bleu (M)" },
+            { "lb": "déi blo Jackett", "fr": "cette veste bleue (F)" },
+            { "lb": "dat blo**t** Hiem", "fr": "cette chemise bleue (N)" },
+            { "lb": "déi blo Sandalen", "fr": "ces sandales bleues (PL)" }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "La n-Reegel s'applique aussi",
+      "blocks": [
+        { "type": "text", "text": "Le n final de la terminaison masculine -en tombe si le mot suivant commence par une consonne autre que d, h, n, t ou z." },
+        {
+          "type": "table",
+          "head": ["Le n reste devant", "Le n tombe devant"],
+          "rows": [["A, E, I, O, U, (Y), D, H, N, T, Z", "B, C, F, G, J, K, L, M, P, Q, R, S, V, W, X, (Y)"]]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "lb": "e blo**en** T-Shirt", "fr": "T : le n reste" },
+            { "lb": "e blo**e** Kostüm", "fr": "K : le n tombe" }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Adjectifs terminés par t ou f",
+      "blocks": [
+        { "type": "text", "text": "Au masculin, devant la terminaison -e(n), la consonne s'adoucit à l'oral et à l'écrit : t devient d, f devient w." },
+        {
+          "type": "examples",
+          "items": [
+            { "lb": "rout → e rou**den** T-Shirt", "fr": "rouge → un t-shirt rouge" },
+            { "lb": "léif → e léi**wen** Hond", "fr": "gentil → un gentil chien" }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Adjectifs d'origine française en -e",
+      "blocks": [
+        { "type": "text", "text": "Pour les adjectifs venus du français qui finissent par un e muet (orange, beige…), attention quand le n tombe (n-Reegel) : on prononce quand même le e, et on le marque d'un tréma (ë)." },
+        {
+          "type": "table",
+          "head": ["Genre", "Exemple"],
+          "rows": [
+            ["M", "en orange**n** T-Shirt / en orang**ë** Kostüm"],
+            ["F", "eng orange Jupe"],
+            ["N", "en orange**t** Hiem"],
+            ["PL", "orange Strëmp"]
+          ]
+        },
+        { "type": "tip", "text": "Pour trouver la bonne forme : 1) le genre du nom, 2) la terminaison (-en, -t ou rien), 3) la n-Reegel au masculin." }
+      ]
+    }
+  ],
+  "questions": [
+    { "id": "adj-1", "lb": "Ech hunn e ___ {Hond|M}.", "answer": "schéinen", "options": ["schéinen", "schéine", "schéint", "schéin"], "fr": "J'ai un beau chien.", "explanation": "Hond est masculin → -en. Devant H, le n reste (n-Reegel)." },
+    { "id": "adj-2", "lb": "Ech kafen e ___ {Pullover|M}.", "answer": "roude", "options": ["roude", "rouden", "routen", "rout"], "fr": "J'achète un pull rouge.", "explanation": "Pullover est masculin → -en, et t devient d (rout → rouden). Devant P, le n tombe : roude." },
+    { "id": "adj-3", "lb": "Si huet eng ___ {Kaz|F}.", "answer": "kleng", "options": ["kleng", "klengen", "klenge", "klengt"], "fr": "Elle a un petit chat.", "explanation": "Kaz est féminin → pas de terminaison." },
+    { "id": "adj-4", "lb": "Hien huet e ___ {Haus|N}.", "answer": "grousst", "options": ["grousst", "groussen", "grousse", "grouss"], "fr": "Il a une grande maison.", "explanation": "Haus est neutre → -t." },
+    { "id": "adj-5", "lb": "Ech hunn e ___ {Frënd|M}.", "answer": "léiwe", "options": ["léiwe", "léiwen", "léifen", "léift"], "fr": "J'ai un ami adorable.", "explanation": "Frënd est masculin → -en, et f devient w (léif → léiwen). Devant F, le n tombe : léiwe." },
+    { "id": "adj-6", "lb": "Dat ass en ___ {Buch|N}.", "answer": "neit", "options": ["neit", "neien", "neie", "nei"], "fr": "C'est un nouveau livre.", "explanation": "Buch est neutre → -t." },
+    { "id": "adj-7", "lb": "Hatt dréit eng ___ {Jupe|F}.", "answer": "laang", "options": ["laang", "laangen", "laange", "laangt"], "fr": "Elle porte une jupe longue.", "explanation": "Jupe est féminin → pas de terminaison." },
+    { "id": "adj-8", "lb": "Ech hu ___ {Schong|PL} un.", "answer": "schwaarz", "options": ["schwaarz", "schwaarzen", "schwaarze", "schwaarzt"], "fr": "Je porte des chaussures noires.", "explanation": "Schong est au pluriel → pas de terminaison." },
+    { "id": "adj-9", "lb": "Mäi {Mantel|M} ass ___.", "answer": "blo", "options": ["blo", "bloen", "bloe", "blot"], "fr": "Mon manteau est bleu.", "explanation": "Après le verbe (ass), l'adjectif ne prend pas de terminaison." },
+    { "id": "adj-10", "lb": "Ech hunn en ___ {Hutt|M}.", "answer": "orangen", "options": ["orangen", "orangë", "oranget", "orange"], "fr": "J'ai un chapeau orange.", "explanation": "Hutt est masculin → -en. Devant H, le n reste : orangen." },
+    { "id": "adj-11", "lb": "Ech hunn en ___ {Mantel|M}.", "answer": "orangë", "options": ["orangë", "orangen", "oranget", "orange"], "fr": "J'ai un manteau orange.", "explanation": "Mantel est masculin, mais devant M le n tombe. Le e se prononce quand même : on écrit orangë." },
+    { "id": "adj-12", "lb": "Si huet en ___ {Kleed|N}.", "answer": "oranget", "options": ["oranget", "orangen", "orangë", "orange"], "fr": "Elle a une robe orange.", "explanation": "Kleed est neutre → -t : oranget." },
+    { "id": "adj-13", "lb": "Dat ass en ___ {Film|M}.", "answer": "interessante", "options": ["interessante", "interessanten", "interessant", "interessantë"], "fr": "C'est un film intéressant.", "explanation": "Film est masculin → -en. Devant F, le n tombe : interessante. Pas de tréma : interessant n'a pas de e muet." },
+    { "id": "adj-14", "lb": "Ech iessen e ___ {Apel|M}.", "answer": "rouden", "options": ["rouden", "roude", "routen", "rout"], "fr": "Je mange une pomme rouge.", "explanation": "Apel est masculin → -en, et t devient d. Devant une voyelle, le n reste : rouden." },
+    { "id": "adj-15", "lb": "Ech huelen dee ___ {Pullover|M}.", "answer": "grénge", "options": ["grénge", "gréngen", "gréngt", "gréng"], "fr": "Je prends ce pull vert.", "explanation": "Même règle avec dee : masculin → -en. Devant P, le n tombe : grénge." },
+    { "id": "adj-16", "lb": "Ech droen dat ___ {Hiem|N}.", "answer": "wäisst", "options": ["wäisst", "wäissen", "wäisse", "wäiss"], "fr": "Je porte la chemise blanche.", "explanation": "Hiem est neutre → -t, aussi après dat." },
+    { "id": "adj-17", "lb": "Ech hätt gär déi ___ {Täsch|F}.", "answer": "giel", "options": ["giel", "gielen", "giele", "gielt"], "fr": "Je voudrais le sac jaune.", "explanation": "Täsch est féminin → pas de terminaison, aussi après déi." },
+    { "id": "adj-18", "lb": "Mir hunn en ___ {Dësch|M}.", "answer": "neien", "options": ["neien", "neie", "neit", "nei"], "fr": "Nous avons une nouvelle table.", "explanation": "Dësch est masculin → -en. Devant D, le n reste : neien." }
+  ]
+}

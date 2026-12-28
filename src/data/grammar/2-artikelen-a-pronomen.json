@@ -1,0 +1,179 @@
+{
+  "id": "artikelen-a-pronomen",
+  "order": 2,
+  "title": "Artikelen a Pronomen",
+  "titleFr": "Les articles et les pronoms",
+  "descriptionFr": "Pronoms personnels, articles, possessifs, et quand utiliser le datif.",
+  "icon": "🏷️",
+  "pages": "p. 141–143",
+  "lesson": [
+    {
+      "heading": "Les pronoms personnels",
+      "blocks": [
+        { "type": "text", "text": "Le pronom change selon sa fonction : sujet (nominatif), complément direct (accusatif) ou complément indirect (datif)." },
+        {
+          "type": "table",
+          "head": ["Nominativ", "Akkusativ", "Dativ"],
+          "rows": [
+            ["ech", "mech", "mir"],
+            ["du", "dech", "dir"],
+            ["hien", "hien", "him"],
+            ["si", "si", "hir"],
+            ["hatt", "hatt", "him"],
+            ["mir", "eis", "eis"],
+            ["dir / Dir", "iech / Iech", "iech / Iech"],
+            ["si (pluriel)", "si", "hinnen"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "lb": "D'Anna gesäit **mech** a seet **mir** Moien.", "fr": "Anna me voit et me dit bonjour." },
+            { "lb": "Ech ruffen **hien** un a schreiwen **him** e Bréif.", "fr": "Je l'appelle et je lui écris une lettre." },
+            { "lb": "Mir besichen **si** a bréngen **hinnen** Blummen.", "fr": "Nous leur rendons visite et nous leur apportons des fleurs." }
+          ]
+        },
+        { "type": "tip", "text": "hatt (elle) s'utilise pour une fille ou une femme appelée par son prénom : les prénoms féminins sont neutres (d'Anna → hatt)." }
+      ]
+    },
+    {
+      "heading": "Les trois genres et les articles",
+      "blocks": [
+        { "type": "text", "text": "Il y a trois genres : masculin (M), féminin (F) et neutre (N). Le genre n'est pas toujours le même qu'en français : den Auto (M), d'Meedchen (N). Dans les exercices, les noms sont colorés selon leur genre." },
+        {
+          "type": "table",
+          "head": ["Genre", "Défini", "Indéfini", "Négation", "Démonstratif"],
+          "rows": [
+            ["M", "de Mann / den Auto", "e Mann / en Auto", "kee Mann / keen Auto", "dee Mann / deen Auto"],
+            ["F", "d'Fra / d'Stad", "eng Fra / eng Stad", "keng Fra / keng Stad", "déi Fra / déi Stad"],
+            ["N", "d'Meedchen / d'Haus", "e Meedchen / en Haus", "kee Meedchen / keen Haus", "dat Meedchen / dat Haus"],
+            ["PL", "d'Kanner / d'Dierfer", "Kanner / Dierfer", "keng Kanner / keng Dierfer", "déi Kanner / déi Dierfer"]
+          ]
+        },
+        { "type": "tip", "text": "Les formes en -n (den, en, keen, deen) suivent la n-Reegel : le n reste devant une voyelle et devant d, h, n, t, z ; il tombe devant les autres consonnes." }
+      ]
+    },
+    {
+      "heading": "Les pronoms qui remplacent un nom",
+      "blocks": [
+        {
+          "type": "table",
+          "head": ["Genre", "Pronom"],
+          "rows": [
+            ["M", "hien / en"],
+            ["F", "si / se"],
+            ["N", "hatt / et"],
+            ["PL", "si / se"]
+          ]
+        },
+        { "type": "text", "text": "hien et hatt s'utilisent seulement pour des personnes. Pour une chose, on dit en (M) et et (N)." },
+        {
+          "type": "examples",
+          "items": [
+            { "lb": "De Studio ass flott. **En** ass awer kleng.", "fr": "Le studio est sympa. Mais il est petit." },
+            { "lb": "D'Villa ass grouss. **Si** huet eng Terrass.", "fr": "La villa est grande. Elle a une terrasse." },
+            { "lb": "D'Haus ass al. **Et** huet e grousse Gaart.", "fr": "La maison est vieille. Elle a un grand jardin." },
+            { "lb": "D'Appartementer sinn nei. **Si** sinn ze verkafen.", "fr": "Les appartements sont neufs. Ils sont à vendre." }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Les possessifs",
+      "blocks": [
+        { "type": "text", "text": "Le possessif dépend de la personne (à qui ?) et du genre du nom possédé." },
+        {
+          "type": "table",
+          "head": ["Persoun", "M", "F", "N", "PL"],
+          "rows": [
+            ["ech", "mäin", "meng", "mäin", "meng"],
+            ["du", "däin", "deng", "däin", "deng"],
+            ["hien / hatt", "säin", "seng", "säin", "seng"],
+            ["si", "hiren", "hir", "hiert", "hir"],
+            ["mir", "eisen", "eis", "eist", "eis"],
+            ["dir / Dir", "ären / Ären", "är / Är", "äert / Äert", "är / Är"],
+            ["si (pluriel)", "hiren", "hir", "hiert", "hir"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "lb": "**Mäi** Bouf ass dräi Joer al.", "fr": "Mon fils a trois ans. (mäin → mäi devant B)" },
+            { "lb": "**Meng** Mamm wunnt zu Esch.", "fr": "Ma mère habite à Esch." },
+            { "lb": "D'Madame Huss wunnt hei. **Hiert** Appartement ass modern.", "fr": "Madame Huss habite ici. Son appartement est moderne." },
+            { "lb": "**Eist** Haus ass frësch renovéiert.", "fr": "Notre maison vient d'être rénovée." }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Le datif",
+      "blocks": [
+        {
+          "type": "table",
+          "head": ["Genre", "Défini", "Indéfini", "Négation", "Démonstratif"],
+          "rows": [
+            ["M", "dem Mann / dem Auto", "engem Mann / engem Auto", "kengem Mann / kengem Auto", "deem Mann / deem Auto"],
+            ["F", "der Fra / der Stad", "enger Fra / enger Stad", "kenger Fra / kenger Stad", "där Fra / där Stad"],
+            ["N", "dem Meedchen / dem Haus", "engem Meedchen / engem Haus", "kengem Meedchen / kengem Haus", "deem Meedchen / deem Haus"],
+            ["PL", "de Kanner / den Dierfer", "Kanner / Dierfer", "kenge Kanner / kengen Dierfer", "deene Kanner / deenen Dierfer"]
+          ]
+        },
+        {
+          "type": "table",
+          "head": ["Persoun", "M", "F", "N", "PL"],
+          "rows": [
+            ["ech", "mengem", "menger", "mengem", "mengen"],
+            ["du", "dengem", "denger", "dengem", "dengen"],
+            ["hien / hatt", "sengem", "senger", "sengem", "sengen"],
+            ["si", "hirem", "hirer", "hirem", "hiren"],
+            ["mir", "eisem", "eiser", "eisem", "eisen"],
+            ["dir / Dir", "ärem / Ärem", "ärer / Ärer", "ärem / Ärem", "ären / Ären"],
+            ["si (pluriel)", "hirem", "hirer", "hirem", "hiren"]
+          ]
+        },
+        { "type": "text", "text": "On utilise le datif :" },
+        {
+          "type": "examples",
+          "items": [
+            { "lb": "Si wunnt an **engem** Appartement.", "fr": "Après une préposition de lieu qui indique une position (Wou?)." },
+            { "lb": "Ech fuere mat **mengem** Brudder an d'Vakanz.", "fr": "Après aus, mat, no, säit/zënter, vun." },
+            { "lb": "Ech hëllefe **menger** Mamm.", "fr": "Avec certains verbes : hëllefen, bréngen, wënschen, gefalen, nolauschteren…" },
+            { "lb": "**Dem** Tom säi Velo ass nei.", "fr": "Avec le possessif double : le vélo de Tom." },
+            { "lb": "Et geet **mengem** Papp gutt. Et ass **der** Fra kal.", "fr": "Avec des expressions impersonnelles : mon père va bien ; la femme a froid." }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    { "id": "art-1", "lb": "Ech gesinn de {Max|M} a wénken ___.", "answer": "him", "options": ["him", "hien", "en", "hir"], "fr": "Je vois Max et je lui fais signe.", "explanation": "wénken se construit avec le datif : hien → him." },
+    { "id": "art-2", "lb": "Kanns du ___ hëllefen?", "answer": "mir", "options": ["mir", "mech", "ech", "mäin"], "fr": "Peux-tu m'aider ?", "explanation": "hëllefen se construit avec le datif : ech → mir." },
+    { "id": "art-3", "lb": "D'{Anna|N}? Ech kennen ___ net.", "answer": "hatt", "options": ["hatt", "him", "si", "hir"], "fr": "Anna ? Je ne la connais pas.", "explanation": "Les prénoms féminins sont neutres : on dit hatt (accusatif : hatt)." },
+    { "id": "art-4", "lb": "Mir ruffen ___ muer un, Madame Weber.", "answer": "Iech", "options": ["Iech", "Dir", "Ärem", "Eis"], "fr": "Nous vous appelons demain, Madame Weber.", "explanation": "Vouvoiement (Dir) à l'accusatif : Iech." },
+    { "id": "art-5", "lb": "D'{Kanner|PL} sinn do. Ech ginn ___ e {Kaddo|M}.", "answer": "hinnen", "options": ["hinnen", "si", "hir", "sech"], "fr": "Les enfants sont là. Je leur donne un cadeau.", "explanation": "ginn (donner) + datif : si (pluriel) → hinnen." },
+    { "id": "art-6", "lb": "___ {Mann|M} schafft am {Büro|M}.", "answer": "De", "options": ["De", "Den", "D'", "Dem"], "fr": "L'homme travaille au bureau.", "explanation": "Mann est masculin : de(n) ; devant M, le n tombe : de." },
+    { "id": "art-7", "lb": "___ {Auto|M} ass nei.", "answer": "Den", "options": ["Den", "De", "D'", "Dat"], "fr": "La voiture est neuve.", "explanation": "Auto est masculin : de(n) ; devant A, le n reste : den." },
+    { "id": "art-8", "lb": "___ {Stad|F} ass schéin.", "answer": "D'", "options": ["D'", "De", "Den", "Dat"], "fr": "La ville est belle.", "explanation": "Stad est féminin : d'." },
+    { "id": "art-9", "lb": "Ech hunn ___ {Haus|N}.", "answer": "en", "options": ["en", "e", "eng", "een"], "fr": "J'ai une maison.", "explanation": "Haus est neutre : e(n) ; devant H, le n reste : en Haus." },
+    { "id": "art-10", "lb": "Si huet ___ {Meedchen|N}.", "answer": "e", "options": ["e", "en", "eng", "ee"], "fr": "Elle a une fille.", "explanation": "Meedchen est neutre : e(n) ; devant M, le n tombe : e Meedchen." },
+    { "id": "art-11", "lb": "Ech hunn ___ {Zäit|F}.", "answer": "keng", "options": ["keng", "kee", "keen", "net"], "fr": "Je n'ai pas le temps.", "explanation": "Négation d'un nom féminin : keng." },
+    { "id": "art-12", "lb": "Hien huet ___ {Auto|M}.", "answer": "keen", "options": ["keen", "kee", "keng", "net"], "fr": "Il n'a pas de voiture.", "explanation": "Négation d'un nom masculin : kee(n) ; devant A, le n reste : keen." },
+    { "id": "art-13", "lb": "Wéi fënns du ___ {Jackett|F}?", "answer": "déi", "options": ["déi", "dee", "dat", "deen"], "fr": "Comment trouves-tu cette veste ?", "explanation": "Démonstratif féminin : déi." },
+    { "id": "art-14", "lb": "Mir wëllen ___ {Haus|N} kafen.", "answer": "dat", "options": ["dat", "dee", "déi", "deen"], "fr": "Nous voulons acheter cette maison.", "explanation": "Démonstratif neutre : dat." },
+    { "id": "art-15", "lb": "De {Studio|M} ass flott. ___ ass awer kleng.", "answer": "En", "options": ["En", "Hien", "Et", "Si"], "fr": "Le studio est sympa. Mais il est petit.", "explanation": "Pour une chose masculine, on dit en (hien seulement pour une personne)." },
+    { "id": "art-16", "lb": "D'{Haus|N} ass al. ___ huet e grousse {Gaart|M}.", "answer": "Et", "options": ["Et", "Hatt", "En", "Si"], "fr": "La maison est vieille. Elle a un grand jardin.", "explanation": "Pour une chose neutre, on dit et (hatt seulement pour une personne)." },
+    { "id": "art-17", "lb": "Ech sinn de {Pol|M}. ___ {Bouf|M} ass dräi {Joer|PL} al.", "answer": "Mäi", "options": ["Mäi", "Meng", "Mäin", "Mengem"], "fr": "Je suis Pol. Mon fils a trois ans.", "explanation": "ech + masculin : mäin ; devant B, le n tombe : mäi." },
+    { "id": "art-18", "lb": "Wou ass ___ {Mamm|F}?", "answer": "deng", "options": ["deng", "däin", "däi", "dengem"], "fr": "Où est ta mère ?", "explanation": "du + féminin : deng." },
+    { "id": "art-19", "lb": "D'Madame Huss wunnt hei. ___ {Appartement|N} ass modern.", "answer": "Hiert", "options": ["Hiert", "Hir", "Hiren", "Säin"], "fr": "Madame Huss habite ici. Son appartement est moderne.", "explanation": "si (elle) + neutre : hiert." },
+    { "id": "art-20", "lb": "___ {Haus|N} ass frësch renovéiert.", "answer": "Eist", "options": ["Eist", "Eis", "Eisen", "Ären"], "fr": "Notre maison vient d'être rénovée.", "explanation": "mir + neutre : eist." },
+    { "id": "art-21", "lb": "Ech schaffe mat ___ {Kolleegin|F}.", "answer": "enger", "options": ["enger", "eng", "engem", "en"], "fr": "Je travaille avec une collègue.", "explanation": "mat + datif. Kolleegin est féminin : enger." },
+    { "id": "art-22", "lb": "Si wunnt an ___ {Appartement|N}.", "answer": "engem", "options": ["engem", "en", "enger", "e"], "fr": "Elle habite dans un appartement.", "explanation": "Position (Wou?) → datif. Appartement est neutre : engem." },
+    { "id": "art-23", "lb": "D'{Kanner|PL} spillen op ___ {Spillplaz|F}.", "answer": "der", "options": ["der", "d'", "dem", "de"], "fr": "Les enfants jouent sur l'aire de jeux.", "explanation": "Position (Wou?) → datif. Spillplaz est féminin : der." },
+    { "id": "art-24", "lb": "Ech hunn e {Kaddo|M} vu ___ {Mann|M} kritt.", "answer": "mengem", "options": ["mengem", "mäi", "menger", "mäin"], "fr": "J'ai reçu un cadeau de mon mari.", "explanation": "vun + datif. Mann est masculin : mengem." },
+    { "id": "art-25", "lb": "Hien hëlleft ___ {Meedche|N} bei den {Hausaufgaben|PL}.", "answer": "sengem", "options": ["sengem", "säin", "senger", "seng"], "fr": "Il aide sa fille à faire ses devoirs.", "explanation": "hëllefen + datif. Meedchen est neutre : sengem." },
+    { "id": "art-26", "lb": "Et geet ___ {Bouf|M} gutt.", "answer": "mengem", "options": ["mengem", "mäi", "menger", "mäin"], "fr": "Mon fils va bien.", "explanation": "Expression impersonnelle + datif. Bouf est masculin : mengem." },
+    { "id": "art-27", "lb": "Et ass ___ {Fra|F} kal.", "answer": "der", "options": ["der", "d'", "dem", "déi"], "fr": "La femme a froid.", "explanation": "Expression impersonnelle + datif. Fra est féminin : der." },
+    { "id": "art-28", "lb": "___ {Tom|M} säi {Velo|M} ass nei.", "answer": "Dem", "options": ["Dem", "De", "Den", "Der"], "fr": "Le vélo de Tom est neuf.", "explanation": "Possessif double : datif + possessif. Tom est masculin : dem Tom säi Velo." }
+  ]
+}
