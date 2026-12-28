@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { GrammarQuestion, GrammarSection } from '../data/types'
 import { fillGap, hasNouns, isSentenceChoice } from '../lib/grammarQuiz'
+import { playFeedbackSound } from '../lib/sounds'
+import { celebrateStreak, currentStreak } from '../lib/streakBurst'
 import { GrammarSentence } from './GrammarSentence'
 
 interface Props {
@@ -8,6 +10,10 @@ interface Props {
   questions: GrammarQuestion[]
   /** Colour nouns by gender, with a tooltip (setting "Aide sur le genre des noms") */
   showGenders: boolean
+  /** Play a sound after each answer (setting "Son") */
+  soundEnabled: boolean
+  /** Throw emojis for a streak of right answers (setting "Animations") */
+  streakEmojis: boolean
   onQuit: () => void
   onRestart: () => void
   onOpenLesson: () => void
@@ -29,7 +35,7 @@ function verdictOf(score: number, total: number) {
   return { emoji: '📚', text: 'Relis la leçon et réessaie, tu vas y arriver !' }
 }
 
-export function GrammarQuizView({ section, questions, showGenders, onQuit, onRestart, onOpenLesson }: Props) {
+export function GrammarQuizView({ section, questions, showGenders, soundEnabled, streakEmojis, onQuit, onRestart, onOpenLesson }: Props) {
   const [index, setIndex] = useState(0)
   const [choice, setChoice] = useState<string | null>(null)
   const [checked, setChecked] = useState<Result | null>(null)
@@ -42,9 +48,11 @@ export function GrammarQuizView({ section, questions, showGenders, onQuit, onRes
   const check = useCallback(() => {
     if (choice === null) return
     const result = { question, given: choice, correct: choice === question.answer }
+    if (soundEnabled) playFeedbackSound(result.correct)
+    if (result.correct && streakEmojis) celebrateStreak(currentStreak(results) + 1)
     setChecked(result)
     setResults((prev) => [...prev, result])
-  }, [choice, question])
+  }, [choice, question, soundEnabled, streakEmojis, results])
 
   const next = useCallback(() => {
     if (index + 1 >= questions.length) {

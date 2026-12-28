@@ -17,16 +17,34 @@ export function saveExerciseKinds(storage: Pick<Storage, 'setItem'>, kinds: read
 }
 
 export const GENDER_HELP_KEY = 'luxlingo.genderHelp'
+export const SOUND_KEY = 'luxlingo.sound'
+export const STREAK_EMOJIS_KEY = 'luxlingo.streakEmojis'
 
-/** Whether grammar exercises colour nouns by gender (enabled by default). */
-export function readGenderHelp(storage: Pick<Storage, 'getItem'>): boolean {
-  const saved = storage.getItem(GENDER_HELP_KEY)
+function readFlag(storage: Pick<Storage, 'getItem'>, key: string): boolean {
+  const saved = storage.getItem(key)
   if (saved === null) return true
   const value: unknown = JSON.parse(saved)
-  if (typeof value !== 'boolean') throw new Error('Invalid gender help setting')
+  if (typeof value !== 'boolean') throw new Error(`Invalid setting ${key}`)
   return value
 }
 
+/** Whether grammar exercises colour nouns by gender (enabled by default). */
+export const readGenderHelp = (storage: Pick<Storage, 'getItem'>) => readFlag(storage, GENDER_HELP_KEY)
+
 export function saveGenderHelp(storage: Pick<Storage, 'setItem'>, enabled: boolean): void {
   storage.setItem(GENDER_HELP_KEY, JSON.stringify(enabled))
+}
+
+/** Whether a sound is played after each answer (enabled by default). */
+export const readSoundEnabled = (storage: Pick<Storage, 'getItem'>) => readFlag(storage, SOUND_KEY)
+
+export function saveSoundEnabled(storage: Pick<Storage, 'setItem'>, enabled: boolean): void {
+  storage.setItem(SOUND_KEY, JSON.stringify(enabled))
+}
+
+/** Whether emojis are thrown across the screen for a streak of right answers (enabled by default). */
+export const readStreakEmojis = (storage: Pick<Storage, 'getItem'>) => readFlag(storage, STREAK_EMOJIS_KEY)
+
+export function saveStreakEmojis(storage: Pick<Storage, 'setItem'>, enabled: boolean): void {
+  storage.setItem(STREAK_EMOJIS_KEY, JSON.stringify(enabled))
 }

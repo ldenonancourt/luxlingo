@@ -7,6 +7,8 @@ import {
   type DrillQuestion,
   isQcmCorrect,
 } from '../lib/verbDrill'
+import { playFeedbackSound } from '../lib/sounds'
+import { celebrateStreak, currentStreak } from '../lib/streakBurst'
 import { type LevelFilter } from '../lib/verbs'
 import { AnswerInput } from './AnswerInput'
 
@@ -21,6 +23,10 @@ export interface DrillResult {
 interface Props {
   verbs: Verb[]
   mode: DrillMode
+  /** Play a sound after each answer (setting "Son") */
+  soundEnabled: boolean
+  /** Throw emojis for a streak of right answers (setting "Animations") */
+  streakEmojis: boolean
   onBack: () => void
 }
 
@@ -101,7 +107,7 @@ function Recap({ results, mode, onRestart, onBack }: { results: DrillResult[]; m
   )
 }
 
-export function VerbDrillView({ verbs, mode, onBack }: Props) {
+export function VerbDrillView({ verbs, mode, soundEnabled, streakEmojis, onBack }: Props) {
   const [level, setLevel] = useState<LevelFilter>('all')
   const [question, setQuestion] = useState<DrillQuestion | null>(null)
   const [results, setResults] = useState<DrillResult[]>([])
@@ -128,11 +134,7 @@ export function VerbDrillView({ verbs, mode, onBack }: Props) {
   }, [pool, mode, round])
 
   const score = results.filter((r) => r.correct).length
-  const streak = (() => {
-    let n = 0
-    for (let i = results.length - 1; i >= 0 && results[i].correct; i--) n++
-    return n
-  })()
+  const streak = currentStreak(results)
 
   const canCheck = question?.mode === 'qcm' ? choice !== null : text.trim().length > 0
 
@@ -151,9 +153,11 @@ export function VerbDrillView({ verbs, mode, onBack }: Props) {
       }
       result = { question, correct: verdict !== 'wrong', given: text.trim(), note: notes[verdict] }
     }
+    if (soundEnabled) playFeedbackSound(result.correct)
+    if (result.correct && streakEmojis) celebrateStreak(streak + 1)
     setChecked(result)
     setResults((prev) => [...prev, result])
-  }, [question, choice, text])
+  }, [question, choice, text, soundEnabled, streakEmojis, streak])
 
   const next = useCallback(() => {
     setQuestion(deckRef.current?.next() ?? null)

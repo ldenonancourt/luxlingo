@@ -6,6 +6,8 @@ import {
   isReadingCorrect,
   isTranslateCorrect,
 } from '../lib/exercises'
+import { playFeedbackSound } from '../lib/sounds'
+import { celebrateStreak, currentStreak } from '../lib/streakBurst'
 import { OrderExercise } from './OrderExercise'
 import { ReadingExercise } from './ReadingExercise'
 import { TranslateExercise } from './TranslateExercise'
@@ -25,6 +27,10 @@ export interface ExerciseResult {
 interface Props {
   title: string
   exercises: Exercise[]
+  /** Play a sound after each answer (setting "Son") */
+  soundEnabled: boolean
+  /** Throw emojis for a streak of right answers (setting "Animations") */
+  streakEmojis: boolean
   onQuit: () => void
   onFinish: (results: ExerciseResult[]) => void
 }
@@ -35,7 +41,7 @@ function emptyReading(exercise: Exercise): (boolean | null)[] {
   return exercise.kind === 'reading' ? exercise.statements.map(() => null) : []
 }
 
-export function SessionView({ title, exercises, onQuit, onFinish }: Props) {
+export function SessionView({ title, exercises, soundEnabled, streakEmojis, onQuit, onFinish }: Props) {
   const [index, setIndex] = useState(0)
   const [results, setResults] = useState<ExerciseResult[]>([])
   const [orderValue, setOrderValue] = useState<string[]>([])
@@ -91,9 +97,11 @@ export function SessionView({ title, exercises, onQuit, onFinish }: Props) {
         break
       }
     }
+    if (soundEnabled) playFeedbackSound(result.correct)
+    if (result.correct && streakEmojis) celebrateStreak(currentStreak(results) + 1)
     setChecked(result)
     setResults((prev) => [...prev, result])
-  }, [exercise, orderValue, choice, text, truths])
+  }, [exercise, orderValue, choice, text, truths, soundEnabled, streakEmojis, results])
 
   const next = useCallback(() => {
     if (index + 1 >= exercises.length) {

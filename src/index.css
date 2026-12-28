@@ -1941,3 +1941,13 @@ button {
 .options--sentences .option {
   font-size: 17px;
 }
+
+/* Emojis thrown across the screen for a streak of right answers */
+.emoji-burst {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1000;
+  pointer-events: none;
+}

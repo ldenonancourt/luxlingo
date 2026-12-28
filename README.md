@@ -9,6 +9,8 @@ A Duolingo-style web app for learning Luxembourgish (for French speakers). The c
 - Two levels: **A1** (Kapitel 1–6) and, below it, **A2** (Kapitel 1–7).
 - Pick a **chapter**, then a **theme** (e.g. *Wéi geet et?*, *Beim Bäcker*), or mix the whole chapter.
 - Choose which exercise types to include in the settings on the home screen. The choice is stored only in the browser on this device.
+- Streaks: from 2 right answers in a row, emojis are thrown from the sides and the bottom of the screen and fall back down. Each extra right answer throws 4 more (no limit), and longer streaks unlock new emojis (at 5 and 10 in a row). It can be turned off in the settings, and is skipped when the system asks for reduced motion.
+- Sounds: a short sound plays after each right or wrong answer (`public/luxlingo-correct.mp3` and `public/luxlingo-wrong.mp3`), in chapter sessions, grammar quizzes and verb practice. It can be turned off in the settings.
 - Dark mode: the 🌙 / ☀️ button next to the settings (⚙️) on the home screen switches between light and dark themes. The choice is also stored on this device.
 - Each session has **up to 10 random exercises** of four kinds, limited by the available material and selected types:
   - **Word order**: drag and drop (or tap) the Luxembourgish words into the right order to translate a French sentence.

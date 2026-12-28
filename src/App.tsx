@@ -12,8 +12,18 @@ import { VerbsView } from './components/VerbsView'
 import { getChapter, getGrammarSection, grammarSections, levels, verbs } from './data'
 import type { GrammarQuestion, Theme } from './data/types'
 import { buildSession, EXERCISE_KINDS, type Exercise, reshuffle } from './lib/exercises'
-import { readExerciseKinds, readGenderHelp, saveExerciseKinds, saveGenderHelp } from './lib/exerciseSettings'
+import {
+  readExerciseKinds,
+  readGenderHelp,
+  readSoundEnabled,
+  readStreakEmojis,
+  saveExerciseKinds,
+  saveGenderHelp,
+  saveSoundEnabled,
+  saveStreakEmojis,
+} from './lib/exerciseSettings'
 import { buildGrammarQuiz } from './lib/grammarQuiz'
+import { preloadFeedbackSounds } from './lib/sounds'
 import { type ColorTheme, readTheme, saveTheme } from './lib/theme'
 import type { DrillMode } from './lib/verbDrill'
 
@@ -52,7 +62,9 @@ export default function App() {
     }
     const kinds = read(() => readExerciseKinds(window.localStorage), [...EXERCISE_KINDS])
     const genderHelp = read(() => readGenderHelp(window.localStorage), true)
-    return { kinds, genderHelp, error }
+    const sound = read(() => readSoundEnabled(window.localStorage), true)
+    const streakEmojis = read(() => readStreakEmojis(window.localStorage), true)
+    return { kinds, genderHelp, sound, streakEmojis, error }
   })
   const [sessionError, setSessionError] = useState('')
   const [theme, setTheme] = useState<ColorTheme>(() => {
@@ -66,6 +78,10 @@ export default function App() {
   useEffect(() => {
     document.documentElement.dataset.theme = theme
   }, [theme])
+
+  useEffect(() => {
+    if (settings.sound) preloadFeedbackSounds()
+  }, [settings.sound])
 
   const toggleTheme = () => {
     const next = theme === 'dark' ? 'light' : 'dark'
@@ -85,11 +101,13 @@ export default function App() {
     setSessionError('')
     setScreen({ name: 'chapter', chapterKey })
   }
-  const updateSettings = ({ kinds, genderHelp }: Settings) => {
+  const updateSettings = ({ kinds, genderHelp, sound, streakEmojis }: Settings) => {
     try {
       saveExerciseKinds(window.localStorage, kinds)
       saveGenderHelp(window.localStorage, genderHelp)
-      setSettings({ kinds, genderHelp, error: '' })
+      saveSoundEnabled(window.localStorage, sound)
+      saveStreakEmojis(window.localStorage, streakEmojis)
+      setSettings({ kinds, genderHelp, sound, streakEmojis, error: '' })
       setScreen({ name: 'home' })
     } catch (error) {
       console.error('Impossible d’enregistrer les paramètres des exercices', error)
@@ -145,7 +163,16 @@ export default function App() {
       return <VerbsView verbs={verbs} onBack={() => setScreen({ name: 'home' })} />
 
     case 'drill':
-      return <VerbDrillView key={screen.mode} verbs={verbs} mode={screen.mode} onBack={() => setScreen({ name: 'home' })} />
+      return (
+        <VerbDrillView
+          key={screen.mode}
+          verbs={verbs}
+          mode={screen.mode}
+          soundEnabled={settings.sound}
+          streakEmojis={settings.streakEmojis}
+          onBack={() => setScreen({ name: 'home' })}
+        />
+      )
 
     case 'grammar': {
       const section = getGrammarSection(screen.sectionId)
@@ -181,6 +208,8 @@ export default function App() {
           section={section}
           questions={screen.questions}
           showGenders={settings.genderHelp}
+          soundEnabled={settings.sound}
+          streakEmojis={settings.streakEmojis}
           onQuit={() => setScreen({ name: 'grammar', sectionId: section.id })}
           onRestart={() => startGrammarQuiz(section.id)}
           onOpenLesson={() => setScreen({ name: 'grammarLesson', sectionId: section.id })}
@@ -213,6 +242,8 @@ export default function App() {
           key={screen.run}
           title={screen.title}
           exercises={screen.exercises}
+          soundEnabled={settings.sound}
+          streakEmojis={settings.streakEmojis}
           onQuit={() => openChapter(screen.origin.chapterKey)}
           onFinish={(results) => setScreen({ name: 'results', origin: screen.origin, title: screen.title, results })}
         />
